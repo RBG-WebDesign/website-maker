@@ -82,7 +82,7 @@ export default async function HomePage() {
             Clone this template, connect your Sanity project, and start building your website today.
           </p>
           <a
-            href="https://github.com/RBG-WebDesign/nextjs-sanity-starter"
+            href="https://github.com/RBG-WebDesign/website-maker"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-4 bg-slate-900 text-white font-semibold rounded-lg hover:bg-slate-800 transition-colors"

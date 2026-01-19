@@ -1,4 +1,4 @@
-# Next.js + Sanity CMS Starter Template
+# Next.js + Sanity Website Maker
 
 A modern, production-ready website template built with **Next.js 16**, **Sanity CMS**, and **Tailwind CSS**. Optimized for Netlify deployment.
 
